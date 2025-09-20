@@ -14,7 +14,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#8098ff',
+    backgroundColor: '##70ff40',
     alignItems: 'center',
     justifyContent: 'center',
   },
